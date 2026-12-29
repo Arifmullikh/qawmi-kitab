@@ -1,9 +1,9 @@
 {
  "schema": 2,
  "repo": "Arifmullikh/qawmi-kitab",
- "generated_at": "2026-11-20T06:19:07Z",
- "total_files": 536,
- "total_size": 12868390316,
+ "generated_at": "2026-12-29T03:09:41Z",
+ "total_files": 537,
+ "total_size": 12868390920,
  "groups": {
   "marhala": "মারহালা (জামাত)",
   "takhassus": "তাখাসসুস"
@@ -349,8 +349,8 @@
    "name_en": "Mizan",
    "group": "marhala",
    "release_url": "https://github.com/Arifmullikh/qawmi-kitab/releases/tag/mizan",
-   "book_count": 33,
-   "matn_count": 29,
+   "book_count": 34,
+   "matn_count": 30,
    "sharh_count": 4,
    "books": [
     {
@@ -814,6 +814,22 @@
        "size": 5779598,
        "url": "https://github.com/Arifmullikh/qawmi-kitab/releases/download/mizan/Matn-Ur__23_Ilm-us-Sarf_Awwalin_Urdu_-al-Bushra.pdf",
        "updated_at": "2026-11-20T05:59:28Z"
+      }
+     ]
+    },
+    {
+     "id": "mizan/kitab-abc3e9ff59894c5dbdd7d699f711f998.pdf",
+     "type": "matn",
+     "title": "পরীক্ষামূলক কিতাব",
+     "lang": "bn",
+     "size": 604,
+     "parts": [
+      {
+       "name": "kitab-abc3e9ff59894c5dbdd7d699f711f998.pdf",
+       "part": 1,
+       "size": 604,
+       "url": "https://github.com/Arifmullikh/qawmi-kitab/releases/download/mizan/kitab-abc3e9ff59894c5dbdd7d699f711f998.pdf",
+       "updated_at": "2026-12-29T03:09:28Z"
       }
      ]
     },
