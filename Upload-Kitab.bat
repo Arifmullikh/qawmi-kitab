@@ -100,7 +100,7 @@ async function upload(files){
  }finally{busy=false;sel.disabled=false;choose.disabled=!sel.value;}
 }
 load();
-<\/script>
+</script>
 </body></html>'''
 
 def token():
